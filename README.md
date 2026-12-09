@@ -1,4 +1,4 @@
-# EDS 220 Homework 4 - Visualizing fire scars through false color
+# Visualizing fire scars through false color
 
 This repository hosts all the work completed by Amapola Garcia during the discussion sections of EDS 220 - *Working with Environmental Datasets*.
 
@@ -13,7 +13,9 @@ Teaching Team:
 - **Teaching Assistant:** [Fatiq Nadeem](https://github.com/fatiqnadeem) 
 
 ## About
-In February 2021, a severe winter storm swept across the U.S. central plains, setting national records for low temperatures. Texas was especially affected, with widespread electricity and water outages. This event ranks among the most severe winter weather incidents in history, resulting in loss of life and long-term economic consequences. In the aftermath, political debate and blame can obscure the facts.
+In January 2025, the Eaton and Palisades fires affected several regions within Los Angeles County, resulting in property damage and resident displacement. I aimed to assess the visibility of burn scars in satellite imagery and to better understand the characteristics of communities where census tracts intersected with the fire perimeters.
+
+To achieve this, I utilized Landsat imagery for mapping burn scars and applied the Environmental Justice Index (EJI) to examine community conditions. The initial analysis focuses on landscape changes, while the subsequent analysis provides context regarding the affected populations.
 
 **This repository contains my work for EDS 220 Homework 4. The notebook uses Landsat 8 imagery and fire perimeter data to create true-color and false-color images of the Eaton and Palisades fires, then maps the fire perimeters over the false-color image.** 
 
