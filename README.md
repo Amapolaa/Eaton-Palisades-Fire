@@ -6,7 +6,7 @@
 * **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science)
 * **Term:** Fall 2026
 
-![False-color Landsat 8 image of the Eaton and Palisades fire burn scars]()
+![False-color Landsat 8 image of the Eaton and Palisades fire burn scars](figures/Palisades_Playa_Vista-1.png)
 
 ## About
 In January 2025, the Eaton and Palisades fires affected several regions within Los Angeles County, resulting in property damage and resident displacement. I aimed to assess the visibility of burn scars in satellite imagery and to better understand the characteristics of communities where census tracts intersected with the fire perimeters.
