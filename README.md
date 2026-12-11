@@ -6,6 +6,7 @@
 * **Course Title:** [EDS 220 - Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220)
 * **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science)
 * **Term:** Fall 2026
+* **Blog post:** [Mapping the Eaton and Palisades Fires](https://amapolaa.github.io/posts/eaton-palisades-fire/)
 
 ![Damage from the Palisades fire](figures/Palisades_Playa_Vista-1.png)
 
@@ -18,9 +19,10 @@ To achieve this, I utilized Landsat imagery for mapping burn scars and applied t
 
 This repository contains two notebooks:
 
-1. **`false-color-analysis.ipynb`** uses Landsat 8 imagery and fire perimeter data to create true-color and false-color images of the Eaton and Palisades fires, then maps the fire perimeters over the false-color image.
+1. **`visualize-fire-scars.ipynb`** uses Landsat 8 imagery and fire perimeter data to create true-color and false-color images of the Eaton and Palisades fires, then maps the fire perimeters over the false-color image.
 
 2. **`eji-analysis.ipynb`** uses the CDC/ATSDR Environmental Justice Index to find the census tracts inside each fire perimeter and compare the percentage of residents who identify as a racial or ethnic minority (`E_MINRTY`) in the two fire areas.
+
 
 ## Highlights of the Analysis
 - Restored the CRS information for the Landsat dataset with `rioxarray`
@@ -48,17 +50,18 @@ The 2024 California EJI geodatabase and data dictionary were downloaded from the
 The data files are not stored in this repository because of their size. To run the notebooks, add them to a `data/` folder as shown below.
 
 ## Repository Structure
+
 ```bash
-eaton-palisades-fires-analysis
+Eaton-Palisades-Fire
 ├── README.md
 ├── .gitignore
 ├── LICENSE
-├── images
-│   └── hero-banner.png
+├── figures
+│   └── Palisades_Playa_Vista-1.png
 ├── notebooks
-│   ├── false-color-analysis.ipynb   # Part 1: false-color images and fire perimeters
+│   ├── visualize-fire-scars.ipynb   # Part 1: false-color images and fire perimeters
 │   └── eji-analysis.ipynb           # Part 2: EJI census tracts within the fire perimeters
-└── data                             # Not tracked by git
+└── data                              # Not tracked by git
     ├── landsat8-2025-02-23-palisades-eaton.nc
     ├── Eaton_Perimeter_20250121
     ├── Palisades_Perimieter_20250121
