@@ -1,16 +1,12 @@
-# Visualizing fire scars through false color
-
-This repository hosts all the work completed by Amapola Garcia during the discussion sections of EDS 220 - *Working with Environmental Datasets*.
+# Visualizing Fire Scars and Affected Communities from the 2025 Eaton and Palisades Fires
 
 * **Author:** Amapola Garcia
-* **Date:** November 15,2026
+* **Date:** December 11, 2026 
 * **Course Title:** [EDS 220 - Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220)
-* **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science).
+* **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science)
 * **Term:** Fall 2026
 
-Teaching Team:
-- **Instructor:** [Carmen Galaz García](https://github.com/carmengg)
-- **Teaching Assistant:** [Fatiq Nadeem](https://github.com/fatiqnadeem) 
+![False-color Landsat 8 image of the Eaton and Palisades fire burn scars]()
 
 ## About
 In January 2025, the Eaton and Palisades fires affected several regions within Los Angeles County, resulting in property damage and resident displacement. I aimed to assess the visibility of burn scars in satellite imagery and to better understand the characteristics of communities where census tracts intersected with the fire perimeters.
